@@ -1,0 +1,26 @@
+clubgg-blackjack/
+├─ app/
+│  ├─ index.html
+│  ├─ vite.config.js
+│  ├─ package.json
+│  └─ src/
+│     ├─ styles.css
+│     ├─ main.jsx
+│     ├─ App.jsx
+│     ├─ lib/
+│     │  └─ supabaseClient.js
+│     ├─ pages/
+│     │  ├─ Login.jsx
+│     │  ├─ Lobby.jsx
+│     │  ├─ Club.jsx
+│     │  └─ Table.jsx
+│     └─ game/
+│        └─ blackjackEngine.js
+├─ supabase/
+│  ├─ schema.sql
+│  ├─ policies.dev.sql
+│  ├─ README-supabase.md
+│  └─ functions/
+│     └─ blackjack/
+│        └─ index.ts
+└─ app/.env.example
